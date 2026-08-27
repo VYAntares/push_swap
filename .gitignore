@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.d
+obj/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+.vscode/
+
+# Binaries
+push_swap
+checker
